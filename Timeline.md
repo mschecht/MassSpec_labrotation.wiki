@@ -13,7 +13,13 @@
 * Learn about Compound Discoverer
 # Week 3
 ## Objectives
+* have list of potential lipome metabolites prepared
+* finish pipeline and run new Bathy data set
 # Week 4
 ## Objectives
+* data analysis
 # Week 5
+* genome exploration 
 ## Objectives
+* prepare poster
+* present at symbioses weekly meeting
