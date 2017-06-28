@@ -3,4 +3,4 @@
 ### M. Sc. student: Matthew Schechter
 ### Supervisor: Dr. Manuel Liebeke
 
-### [Lab_notebook](https://github.com/mschecht/MassSpec_labrotation/wiki/Table-of-Contents)
+### [Lab_notebook](https://github.com/mschecht/MassSpec_labrotation/wiki/Lab_notebook)
