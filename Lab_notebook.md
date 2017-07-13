@@ -14,8 +14,8 @@
 * Week 4
     * [10.7.2017](https://github.com/mschecht/MassSpec_labrotation/wiki/10.7.17)      
     * [11.7.2017](https://github.com/mschecht/MassSpec_labrotation/wiki/11.7.17)
-    * []()
-    * []()
+    * [12.7.2017](https://github.com/mschecht/MassSpec_labrotation/wiki/12.7.17)
+    * [13.7.2017](https://github.com/mschecht/MassSpec_labrotation/wiki/13.7.17)
     * []()
 * Week 5
     * [Biweekly Report 2]()      
